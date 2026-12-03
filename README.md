@@ -41,7 +41,7 @@
 * **Оригинал:** Lord Ruthwen; ou, Les Vampires - Cyprien Bérard
 * **Год публикации:** 1820 (Париж)
 * **Язык оригинала:** Французский
-* **Ссылка на перевод (RU):** Лорд Рутвен, или Вампиры - Сиприен Берар. Том 1/ Том 2
+* **Ссылка на перевод (RU):** Лорд Рутвен, или Вампиры - Сиприен Берар. [Том 1](https://github.com/flame-banshee/Literature/blob/main/Lord%20Ruthwen%3B%20ou%2C%20Les%20vampires%20vol1%20-%20Cyprien%20Berard_RU%20(%D0%9B%D0%BE%D1%80%D0%B4%20%D0%A0%D1%83%D1%82%D0%B2%D0%B5%D0%BD%2C%20%D0%B8%D0%BB%D0%B8%20%D0%92%D0%B0%D0%BC%D0%BF%D0%B8%D1%80%D1%8B.%20%D0%A2%D0%BE%D0%BC%201).txt)/ [Том 2](https://github.com/flame-banshee/Literature/blob/main/Lord%20Ruthwen%3B%20ou%2C%20Les%20vampires_vol2%20-%20Cyprien%20Berard_RU%20(%D0%9B%D0%BE%D1%80%D0%B4%20%D0%A0%D1%83%D1%82%D0%B2%D0%B5%D0%BD%2C%20%D0%B8%D0%BB%D0%B8%20%D0%92%D0%B0%D0%BC%D0%BF%D0%B8%D1%80%D1%8B.%20%D0%A2%D0%BE%D0%BC%202).txt)
 * **Ссылка на оригинал:** Lord Ruthwen; ou, Les vampires - Cyprien Bérard: [scan](https://archive.org/details/lordruthwenoule00brgoog/page/n8/mode/2up)/
  [text](https://books.openedition.org/pufc/904?lang=en#anchor-toc-1-2)
 
